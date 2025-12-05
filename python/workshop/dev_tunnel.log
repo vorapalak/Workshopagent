@@ -1,0 +1,10 @@
+
+You are using an older version of the devtunnel CLI. Please upgrade to the latest version by using one of the method(s):
+- Direct download: https://aka.ms/TunnelsCliDownload/win-x64
+- Package manager command: 'winget install Microsoft.devtunnel'
+
+Hosting port: 8000
+Connect via browser: https://fg9cwc3q.asse.devtunnels.ms:8000, https://fg9cwc3q-8000.asse.devtunnels.ms
+Inspect network activity: https://fg9cwc3q-8000-inspect.asse.devtunnels.ms
+
+Ready to accept connections for tunnel: fancy-pond-mnw51c9.asse

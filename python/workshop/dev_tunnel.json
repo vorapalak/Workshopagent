@@ -1,0 +1,27 @@
+{
+  "tunnel": {
+    "tunnelId": "fancy-pond-mnw51c9.asse",
+    "hostConnections": 0,
+    "clientConnections": 0,
+    "labels": [],
+    "tunnelExpiration": "30 days",
+    "description": "",
+    "currentUploadRate": "0 MB/s (limit: 20 MB/s)",
+    "currentDownloadRate": "0 MB/s (limit: 20 MB/s)",
+    "ports": [
+      {
+        "portNumber": 8000,
+        "protocol": "auto"
+      }
+    ],
+    "accessControl": [
+      {
+        "type": "Anonymous",
+        "subjects": [],
+        "scopes": [
+          "connect"
+        ]
+      }
+    ]
+  }
+}

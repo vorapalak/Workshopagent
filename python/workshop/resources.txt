@@ -1,0 +1,5 @@
+﻿Azure AI Foundry Resources:
+- Resource Group Name: rg-zava-agent-wks
+- AI Project Name: prj-zava-agent-wks-57395863
+- Foundry Resource Name: fdy-zava-agent-wks-57395863
+- Application Insights Name: appi-zava-agent-wks-57395863
